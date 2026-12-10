@@ -180,6 +180,17 @@ nano ~/.ssh/authorized_keys
 
 <img width="1718" height="920" alt="vmware_UUCFV2LUQa" src="https://github.com/user-attachments/assets/90ac15ac-6c27-4eef-bb37-8af8ef3d0f3e" />
 
+С помощью сочетания клавиш Ctrl+O сохраняем изменения и с помощью Ctrl+X выходи из ркдактора
+
+Далее задаем права доступа к системе ВМ: 
+
+```bash
+chmod 700 ~/.ssh
+chmod 600 ~/.ssh/authorized_keys
+```
+
+<img width="476" height="55" alt="vmware_wkj27c2FgH" src="https://github.com/user-attachments/assets/df786461-8efd-4a1f-bbed-29cab2091c21" />
+
 
 При повторном выполнении команды `ssh vlados475@127.0.0.1` с основного компьютера все подключилось автоматически без нужды ввода пароля:
 
