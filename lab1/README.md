@@ -38,6 +38,8 @@
 
 В мастере создания новой виртуальной машины (**Create a New Virtual Machine**) указан путь к ISO-образу Debian. В качестве гостевой операционной системы выбрана **Debian 13 Trixie (64-bit)**.
 
+<img width="428" height="430" alt="vmware_nNx5ztbAvK" src="https://github.com/user-attachments/assets/25a7fd5f-4fca-4ccd-ae69-d28f84dfe540" />
+
 При настройке виртуальной машины и параметров установки заданы следующие значения:
 * сетевое имя хоста (Hostname): `pc1`;
 * имя пользователя (Username): `vlados475`;
@@ -48,7 +50,12 @@
 * процессор: **8 ЦПУ**;
 * жёсткий диск: **200 ГБ**.
 
-![Параметры оборудования виртуальной машины](1/vmware_settings.png)
+<img width="426" height="427" alt="vmware_CfxFA8GH4L" src="https://github.com/user-attachments/assets/b1a24165-e66b-4688-b4ba-3d9edff7a855" />
+
+<img width="428" height="430" alt="vmware_P8TuibXECD" src="https://github.com/user-attachments/assets/838c25b5-39f8-4b3d-8a0d-1ddeec76a284" />
+
+<img width="756" height="716" alt="vmware_pM2maTjGpR" src="https://github.com/user-attachments/assets/c30d9713-ff33-4b1a-93b7-3085b5c9b047" />
+
 
 ---
 
