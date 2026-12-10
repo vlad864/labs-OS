@@ -12,7 +12,7 @@
 |---|---|
 | Виртуальная машина | VMware Workstation Pro |
 | Гостевая ОС | Debian 13 Trixie |
-| Хост-система | Windows 11 pro 26H2, терминал PowerShell |
+| Хост-система | Windows 11 pro 26H2 |
 
 ---
 
@@ -100,7 +100,6 @@ ip a
 ```
 <img width="836" height="255" alt="vmware_KdMEn9lmXz" src="https://github.com/user-attachments/assets/d79c11e3-3dfc-49f8-b46c-c8a2acf5c8bc" />
 
-![Обновление пакетов системы](1/apt_update.png)
 
 ---
 
@@ -114,15 +113,21 @@ ip a
 sudo apt install -y openssh-server
 ```
 
-Служба SSH включена в автозагрузку и запущена. Проверка состояния службы выполнена командой:
+<img width="690" height="148" alt="vmware_hBSG8Q4Zgw" src="https://github.com/user-attachments/assets/a6a898f5-4461-4dd5-b935-63a3c75de10d" />
+
+Служба SSH обновлена и не требует новой версии. 
+
+Проверка состояния службы выполнена командой:
 
 ```bash
 sudo systemctl status ssh
 ```
 
+<img width="695" height="316" alt="vmware_Lj77T94NIF" src="https://github.com/user-attachments/assets/5dd8fbd5-0b45-46f2-87b7-372808ed91c1" />
+
 Согласно выводу, сервис `ssh.service` находится в статусе `active (running)` и принимает входящие соединения на стандартном порту `22`.
 
-![Статус службы SSH](1/ssh_status.png)
+
 
 ### 4.2. Проброс порта для режима NAT
 
