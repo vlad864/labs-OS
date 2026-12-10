@@ -161,7 +161,7 @@ ssh-keygen -t ed25519
 
 <img width="971" height="383" alt="powershell_296FC5lanE" src="https://github.com/user-attachments/assets/e9be34f5-5647-4ee0-8201-a346c9258ccd" />
 
-Публичный ключ (`C:\Users\Vlad\.ssh\id_ed25519.pub`) был скопирован и добавлен в файл `~/.ssh/authorized_keys` пользователя `vlados475` на виртуальной машине через редактор `nano`, после чего назначены корректные права доступа и спомощью команды cat был выведен ключ:
+С помощью команды cat был выведен ключ:
 
 ```bash
 cat C:\Users\Vlad\.ssh\id_ed25519.pub
@@ -169,21 +169,22 @@ cat C:\Users\Vlad\.ssh\id_ed25519.pub
 
 <img width="781" height="28" alt="image" src="https://github.com/user-attachments/assets/0e980cce-133e-4265-884d-fa16f9765ce1" />
 
+Публичный ключ (`C:\Users\Vlad\.ssh\id_ed25519.pub`) был скопирован и добавлен в файл `~/.ssh/authorized_keys` пользователя `vlados475` на виртуальной машине через редактор `nano`, после чего назначены корректные права доступа и
 
 ```bash
 mkdir -p ~/.ssh
 nano ~/.ssh/authorized_keys
-chmod 700 ~/.ssh
-chmod 600 ~/.ssh/authorized_keys
 ```
 
-![Генерация SSH-ключа Ed25519](1/ssh_keygen.png)
+<img width="595" height="58" alt="vmware_U2SbU3OujO" src="https://github.com/user-attachments/assets/6cb3b0f7-a8ce-4a00-8a46-3485c952723e" />
+
 
 При повторном выполнении команды `ssh vlados475@127.0.0.1` с основного компьютера все подключилось автоматически без нужды ввода пароля:
 
 ```bash
 ssh vlados475@127.0.0.1
 ```
+
 <img width="814" height="140" alt="powershell_sOfsj55WcT" src="https://github.com/user-attachments/assets/e12bcc87-365c-42e2-bcee-1356fa9cc2e9" />
 
 ---
