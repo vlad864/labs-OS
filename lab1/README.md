@@ -36,7 +36,7 @@
 
 <img width="1346" height="872" alt="chrome_hgyJKUSCQh" src="https://github.com/user-attachments/assets/55255494-fc5b-4c73-a016-58cb371b0bfd" />
 
-В мастере создания новой виртуальной машины (**Create a New Virtual Machine**) указан путь к ISO-образу Debian. В качестве гостевой операционной системы выбрана **Debian 13 Trixie х 64-bit**.
+При создания новой виртуальной машины (**Create a New Virtual Machine**) указан путь к ISO-образу Debian. В качестве гостевой ОС была выбрана версия **Debian 13 Trixie х 64-bit**.
 
 <img width="428" height="430" alt="vmware_nNx5ztbAvK" src="https://github.com/user-attachments/assets/25a7fd5f-4fca-4ccd-ae69-d28f84dfe540" />
 
@@ -52,6 +52,8 @@
 <img width="426" height="427" alt="vmware_CfxFA8GH4L" src="https://github.com/user-attachments/assets/b1a24165-e66b-4688-b4ba-3d9edff7a855" />
 
 <img width="428" height="430" alt="vmware_P8TuibXECD" src="https://github.com/user-attachments/assets/838c25b5-39f8-4b3d-8a0d-1ddeec76a284" />
+
+<img width="745" height="723" alt="vmware_80LPUli1tr" src="https://github.com/user-attachments/assets/bdbcebd7-fade-425a-9635-04065dcafdc8" />
 
 
 ---
