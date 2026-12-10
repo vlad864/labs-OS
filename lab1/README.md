@@ -20,7 +20,7 @@
 
 ### 1.1. Установка VMware Workstation
 
-Установочный файл гипервизора VMware Workstation Pro загружен с ресурса https://www.techpowerup.com/download/vmware-workstation-pro/. Выполнена установка программного обеспечения на хост-систему со стандартными параметрами конфигурации.
+Установочный файл гипервизора VMware Workstation Pro загружен с ресурса https://www.techpowerup.com/download/vmware-workstation-pro/. Выполнена установка программного обеспечения на хост-систему.
 
 <img width="1002" height="641" alt="chrome_6rvLXaGd4X" src="https://github.com/user-attachments/assets/6d83c0ad-885a-4e81-ad1d-e6924513e614" />
 
@@ -36,7 +36,7 @@
 
 <img width="1346" height="872" alt="chrome_hgyJKUSCQh" src="https://github.com/user-attachments/assets/55255494-fc5b-4c73-a016-58cb371b0bfd" />
 
-В мастере создания новой виртуальной машины (**Create a New Virtual Machine**) указан путь к ISO-образу Debian. В качестве гостевой операционной системы выбрана **Debian 13 Trixie (64-bit)**.
+В мастере создания новой виртуальной машины (**Create a New Virtual Machine**) указан путь к ISO-образу Debian. В качестве гостевой операционной системы выбрана **Debian 13 Trixie х 64-bit**.
 
 <img width="428" height="430" alt="vmware_nNx5ztbAvK" src="https://github.com/user-attachments/assets/25a7fd5f-4fca-4ccd-ae69-d28f84dfe540" />
 
@@ -46,7 +46,7 @@
 * заданы пароли для учётной записи пользователя `vlados475` и суперпользователя `root`.
 
 Виртуальному оборудованию выделены следующие ресурсы:
-* оперативная память: **8.6 ГБ**;
+* оперативная память: **8 ГБ**;
 * процессор: **8 ЦПУ**;
 * жёсткий диск: **200 ГБ**.
 
@@ -63,13 +63,13 @@
 
 ## 2. Установка Debian
 
-После запуска виртуальной машины выполнен процесс установки Debian: выбраны язык системы, часовой пояс, выполнена разметка диска, установлены базовые системные утилиты и окружение рабочего стола. После перезагрузки загрузился рабочий стол Debian.
+После запуска виртуальной машины выполнен процесс установки Debian: выбраны, часовой пояс и язык, выполнена разметка диска,выбрано окружение рабочего стола. После перезагрузки загрузился рабочий стол Debian.
 
-![Рабочий стол Debian](1/vm_debian.png)
+<img width="1716" height="920" alt="vmware_6iCSfYCz08" src="https://github.com/user-attachments/assets/87cb2a0a-44a5-4cca-b319-69a4aa3e4e2b" />
 
-Проверка работоспособности системы и доступа в интернет выполнена с помощью запуска браузера Firefox и терминала.
+Проверка работа системы с помощью браузера Firefox и загрузки сайта.
 
-![Проверка работы браузера](1/browser_vm.png)
+<img width="1716" height="920" alt="vmware_46CCTT0NtX" src="https://github.com/user-attachments/assets/f5069f67-fc93-4103-8e5f-4c083e14ee4a" />
 
 Основные параметры развёрнутой системы:
 * Имя компьютера: `pc1`;
