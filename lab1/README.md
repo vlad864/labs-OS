@@ -54,10 +54,6 @@
 
 <img width="428" height="430" alt="vmware_P8TuibXECD" src="https://github.com/user-attachments/assets/838c25b5-39f8-4b3d-8a0d-1ddeec76a284" />
 
-Был настроен сетевой режим для входа через IP-адрес основного ПК.
-
-<img width="756" height="716" alt="vmware_pM2maTjGpR" src="https://github.com/user-attachments/assets/c30d9713-ff33-4b1a-93b7-3085b5c9b047" />
-
 
 ---
 
@@ -71,9 +67,6 @@
 
 <img width="1716" height="920" alt="vmware_46CCTT0NtX" src="https://github.com/user-attachments/assets/f5069f67-fc93-4103-8e5f-4c083e14ee4a" />
 
-Основные параметры развёрнутой системы:
-* Имя компьютера: `pc1`;
-* Пользователь: `vlados475`.
 
 ---
 
@@ -83,7 +76,7 @@
 
 В параметрах виртуальной машины (**VM -> Settings -> Network Adapter**) были протестированы режимы работы сетевого адаптера **Bridged** и **NAT**. Для основной работы выбран режим **NAT** с активными параметрами *Connected* и *Connect at power on*.
 
-![Настройка сетевого адаптера NAT](1/nat_settings.png)
+<img width="757" height="734" alt="vmware_k676nupWRR" src="https://github.com/user-attachments/assets/2bde2e11-803f-4ed0-afc2-f0ef07cb7b7b" />
 
 С помощью команды `ip a` определён внутренний IP-адрес виртуальной машины в подсети VMware NAT: на интерфейсе `ens33` получен адрес **`192.168.255.129`**.
 
