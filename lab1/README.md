@@ -40,11 +40,11 @@
 
 <img width="428" height="430" alt="vmware_nNx5ztbAvK" src="https://github.com/user-attachments/assets/25a7fd5f-4fca-4ccd-ae69-d28f84dfe540" />
 
-При настройке виртуальной машины и параметров установки заданы следующие значения:
+При настройке ОС в виртуальной машине заданы следующие характерики пользователя:
 * сетевое имя хоста (Hostname): `pc1`;
 * имя пользователя (Username): `vlados475`;
 
-Виртуальному оборудованию выделены следующие ресурсы:
+Виртуальному оборудованию выведены следующие системные характеристики:
 * оперативная память: **8 ГБ**;
 * процессор: **8 ЦПУ**;
 * жёсткий диск: **200 ГБ**.
@@ -62,7 +62,7 @@
 
 <img width="1716" height="920" alt="vmware_6iCSfYCz08" src="https://github.com/user-attachments/assets/87cb2a0a-44a5-4cca-b319-69a4aa3e4e2b" />
 
-Проверка работа системы с помощью браузера Firefox и загрузки сайта.
+Проверка работа системы с помощью браузера Firefox и загрузки сайта Википедии.
 
 <img width="1716" height="920" alt="vmware_46CCTT0NtX" src="https://github.com/user-attachments/assets/f5069f67-fc93-4103-8e5f-4c083e14ee4a" />
 
@@ -124,7 +124,7 @@ sudo systemctl status ssh
 
 <img width="695" height="316" alt="vmware_Lj77T94NIF" src="https://github.com/user-attachments/assets/5dd8fbd5-0b45-46f2-87b7-372808ed91c1" />
 
-Согласно выводу, сервис ssh находится в статусе активно`active (running)` и принимает входящие соединения на стандартном порту `22`.
+Согласно выводу, сервис ssh находится в статусе активно `active (running)` и принимает входящие соединения на порт `22`.
 
 
 
@@ -168,7 +168,7 @@ cat C:\Users\Vlad\.ssh\id_ed25519.pub
 
 <img width="781" height="28" alt="image" src="https://github.com/user-attachments/assets/0e980cce-133e-4265-884d-fa16f9765ce1" />
 
-Публичный ключ (`C:\Users\Vlad\.ssh\id_ed25519.pub`) был скопирован и добавлен в файл `~/.ssh/authorized_keys` пользователя `vlados475` на виртуальной машине через редактор `nano`, после чего назначены корректные права доступа:
+Публичный ключ (`C:\Users\Vlad\.ssh\id_ed25519.pub`) был скопирован и добавлен в файл `~/.ssh/authorized_keys` пользователя `vlados475` на виртуальной машине, после чего назначены права доступа:
 
 ```bash
 mkdir -p ~/.ssh
