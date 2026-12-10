@@ -54,6 +54,8 @@
 
 <img width="428" height="430" alt="vmware_P8TuibXECD" src="https://github.com/user-attachments/assets/838c25b5-39f8-4b3d-8a0d-1ddeec76a284" />
 
+Был настроен сетевой режим для входа через IP-адрес основного ПК.
+
 <img width="756" height="716" alt="vmware_pM2maTjGpR" src="https://github.com/user-attachments/assets/c30d9713-ff33-4b1a-93b7-3085b5c9b047" />
 
 
