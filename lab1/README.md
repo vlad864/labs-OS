@@ -11,7 +11,7 @@
 | Компонент | Версия |
 |---|---|
 | Виртуальная машина | VMware Workstation Pro |
-| Гостевая ОС | Debian 13 Trixie |
+| Виртуальная ОС | Debian 13 Trixie |
 | Хост-система | Windows 11 pro 26H2 |
 
 ---
@@ -20,7 +20,7 @@
 
 ### 1.1. Установка VMware Workstation
 
-Установочный файл гипервизора VMware Workstation Pro загружен с ресурса https://www.techpowerup.com/download/vmware-workstation-pro/. Выполнена установка программного обеспечения на хост-систему.
+Установочный файл гипервизора VMware Workstation Pro загружен с ресурса https://www.techpowerup.com/download/vmware-workstation-pro/. Выполнена установка программного обеспечения на главную систему.
 
 <img width="1002" height="641" alt="chrome_6rvLXaGd4X" src="https://github.com/user-attachments/assets/6d83c0ad-885a-4e81-ad1d-e6924513e614" />
 
@@ -43,7 +43,6 @@
 При настройке виртуальной машины и параметров установки заданы следующие значения:
 * сетевое имя хоста (Hostname): `pc1`;
 * имя пользователя (Username): `vlados475`;
-* заданы пароли для учётной записи пользователя `vlados475` и суперпользователя `root`.
 
 Виртуальному оборудованию выделены следующие ресурсы:
 * оперативная память: **8 ГБ**;
@@ -78,13 +77,13 @@
 
 ```bash
 sudo apt-get update
-sudo apt-get upgrade -y
+sudo apt-get upgrade 
 ```
 
 <img width="1716" height="920" alt="vmware_Nl3aMfe8Zb" src="https://github.com/user-attachments/assets/f3bc3e88-717a-496c-9327-8776ccfbc7b0" />
 
 
-Команды успешно обратились к репозиториям Debian (`deb.debian.org`, `security.debian.org`) и обновили пакеты без ошибок.
+Команды успешно обратились к репозиториям Debian и обновила пакеты без ошибок.
 
 
 ### 3.2. Режимы NAT и Bridged
@@ -125,7 +124,7 @@ sudo systemctl status ssh
 
 <img width="695" height="316" alt="vmware_Lj77T94NIF" src="https://github.com/user-attachments/assets/5dd8fbd5-0b45-46f2-87b7-372808ed91c1" />
 
-Согласно выводу, сервис `ssh.service` находится в статусе `active (running)` и принимает входящие соединения на стандартном порту `22`.
+Согласно выводу, сервис ssh находится в статусе активно`active (running)` и принимает входящие соединения на стандартном порту `22`.
 
 
 
