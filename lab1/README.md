@@ -12,7 +12,7 @@
 |---|---|
 | Программа-гипервизор | VMware Workstation Pro |
 | Гостевая ОС | Debian 13 «Trixie» |
-| Хост-система | Windows, терминал (PowerShell) |
+| Хост-система | Windows, терминал PowerShell |
 
 ---
 
@@ -22,7 +22,8 @@
 
 Установочный файл гипервизора VMware Workstation Pro загружен с ресурса https://www.techpowerup.com/download/vmware-workstation-pro/. Выполнена установка программного обеспечения на хост-систему со стандартными параметрами конфигурации.
 
-![Установка VMware Workstation](<img width="1002" height="641" alt="chrome_6rvLXaGd4X" src="https://github.com/user-attachments/assets/381f38ae-c64d-4ee0-9793-9fca936869fa" />)
+<img width="1002" height="641" alt="chrome_6rvLXaGd4X" src="https://github.com/user-attachments/assets/6d83c0ad-885a-4e81-ad1d-e6924513e614" />
+
 
 ### 1.2. Создание виртуальной машины
 
