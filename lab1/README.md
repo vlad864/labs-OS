@@ -23,6 +23,9 @@
 Установочный файл гипервизора VMware Workstation Pro загружен с ресурса https://www.techpowerup.com/download/vmware-workstation-pro/. Выполнена установка программного обеспечения на хост-систему со стандартными параметрами конфигурации.
 
 <img width="1002" height="641" alt="chrome_6rvLXaGd4X" src="https://github.com/user-attachments/assets/6d83c0ad-885a-4e81-ad1d-e6924513e614" />
+После этого была выполнена установка ВМ на компьютер.
+<img width="495" height="392" alt="VMware-Workstation-Full-26H1u1-25688693_aqu6B0uUK6" src="https://github.com/user-attachments/assets/bd0d8258-3f13-48e4-acd4-b722ba9f3eba" />
+
 
 
 ### 1.2. Создание виртуальной машины
