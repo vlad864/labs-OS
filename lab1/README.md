@@ -169,7 +169,7 @@ cat C:\Users\Vlad\.ssh\id_ed25519.pub
 
 <img width="781" height="28" alt="image" src="https://github.com/user-attachments/assets/0e980cce-133e-4265-884d-fa16f9765ce1" />
 
-Публичный ключ (`C:\Users\Vlad\.ssh\id_ed25519.pub`) был скопирован и добавлен в файл `~/.ssh/authorized_keys` пользователя `vlados475` на виртуальной машине через редактор `nano`, после чего назначены корректные права доступа и
+Публичный ключ (`C:\Users\Vlad\.ssh\id_ed25519.pub`) был скопирован и добавлен в файл `~/.ssh/authorized_keys` пользователя `vlados475` на виртуальной машине через редактор `nano`, после чего назначены корректные права доступа:
 
 ```bash
 mkdir -p ~/.ssh
@@ -177,6 +177,8 @@ nano ~/.ssh/authorized_keys
 ```
 
 <img width="595" height="58" alt="vmware_U2SbU3OujO" src="https://github.com/user-attachments/assets/6cb3b0f7-a8ce-4a00-8a46-3485c952723e" />
+
+<img width="1718" height="920" alt="vmware_UUCFV2LUQa" src="https://github.com/user-attachments/assets/90ac15ac-6c27-4eef-bb37-8af8ef3d0f3e" />
 
 
 При повторном выполнении команды `ssh vlados475@127.0.0.1` с основного компьютера все подключилось автоматически без нужды ввода пароля:
