@@ -140,7 +140,7 @@ sudo systemctl status ssh
 
 <img width="494" height="526" alt="vmnetcfg_93mcAc2ZhB" src="https://github.com/user-attachments/assets/30c06052-1ac9-45f8-aa0d-1ff9bddf1163" />
 
-### 4.3. Подключение по паролю
+### 4.3. Подключение по паролю и по ключу.
 
 В терминале хост-системы (Windows PowerShell) выполнено подключение к виртуальной машине:
 
@@ -150,9 +150,7 @@ ssh vlados475@127.0.0.1
 
 После подтверждения отпечатка ключа хоста (`yes`) и ввода пароля пользователя `vlados475` осуществлён успешный вход в консоль виртуальной машины `vlados475@pc1:~$`.
 
-![Подключение по SSH с использованием пароля](1/ssh_password.png)
-
-### 4.4. Подключение по ключу
+<img width="760" height="288" alt="powershell_bhDYDfnnpP" src="https://github.com/user-attachments/assets/1dbab958-97ad-4c55-b698-74d9dabeb54b" />
 
 Для входа без пароля на основном компьютере (Windows PowerShell) сгенерирована пара криптографических ключей Ed25519:
 
