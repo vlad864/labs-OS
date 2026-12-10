@@ -133,13 +133,12 @@ sudo systemctl status ssh
 
 Так как в режиме NAT виртуальная машина изолирована от прямых входящих подключений извне, в редакторе виртуальных сетей VMware (**Edit -> Virtual Network Editor -> VMnet8 (NAT) -> NAT Settings -> Port Forwarding**) добавлено правило перенаправления портов:
 
-| Протокол | Порт хоста (Host Port) | IP-адрес гостя (Virtual Machine IP) | Порт гостя (Virtual Machine Port) | Описание |
-|---|---|---|---|---|
-| TCP | `22` | `192.168.255.129` | `22` | `ssh_vm` |
+<img width="356" height="224" alt="vmnetcfg_qPtc6yBHV8" src="https://github.com/user-attachments/assets/7f1cc28a-a8f7-4828-8d35-d5fa9f07cbbf" />
+
 
 Теперь обращение к порту `22` на локальном адресе хоста `127.0.0.1` перенаправляется на порт `22` виртуальной машины `192.168.255.129`.
 
-![Настройка проброса портов в VMware](1/port_forwarding.png)
+<img width="494" height="526" alt="vmnetcfg_93mcAc2ZhB" src="https://github.com/user-attachments/assets/30c06052-1ac9-45f8-aa0d-1ff9bddf1163" />
 
 ### 4.3. Подключение по паролю
 
