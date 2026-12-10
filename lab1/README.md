@@ -161,7 +161,14 @@ ssh-keygen -t ed25519
 
 <img width="971" height="383" alt="powershell_296FC5lanE" src="https://github.com/user-attachments/assets/e9be34f5-5647-4ee0-8201-a346c9258ccd" />
 
-Публичный ключ (`C:\Users\Vlad\.ssh\id_ed25519.pub`) был скопирован и добавлен в файл `~/.ssh/authorized_keys` пользователя `vlados475` на виртуальной машине через редактор `nano`, после чего назначены корректные права доступа:
+Публичный ключ (`C:\Users\Vlad\.ssh\id_ed25519.pub`) был скопирован и добавлен в файл `~/.ssh/authorized_keys` пользователя `vlados475` на виртуальной машине через редактор `nano`, после чего назначены корректные права доступа и спомощью команды cat был выведен ключ:
+
+```bash
+cat C:\Users\Vlad\.ssh\id_ed25519.pub
+```
+
+<img width="781" height="28" alt="image" src="https://github.com/user-attachments/assets/0e980cce-133e-4265-884d-fa16f9765ce1" />
+
 
 ```bash
 mkdir -p ~/.ssh
