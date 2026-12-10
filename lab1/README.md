@@ -11,8 +11,8 @@
 | Компонент | Версия |
 |---|---|
 | Виртуальная машина | VMware Workstation Pro |
-| Гостевая ОС | Debian 13 «Trixie» |
-| Хост-система | Windows, терминал PowerShell |
+| Гостевая ОС | Debian 13 Trixie |
+| Хост-система | Windows 11 pro 26H2, терминал PowerShell |
 
 ---
 
@@ -84,7 +84,7 @@ sudo apt-get upgrade -y
 <img width="1716" height="920" alt="vmware_Nl3aMfe8Zb" src="https://github.com/user-attachments/assets/f3bc3e88-717a-496c-9327-8776ccfbc7b0" />
 
 
-Команды успешно обратились к сетевым репозиториям Debian (`deb.debian.org`, `security.debian.org`) и обновили пакеты без ошибок.
+Команды успешно обратились к репозиториям Debian (`deb.debian.org`, `security.debian.org`) и обновили пакеты без ошибок.
 
 
 ### 3.2. Режимы NAT и Bridged
@@ -98,8 +98,7 @@ sudo apt-get upgrade -y
 ```bash
 ip a
 ```
-
-
+<img width="836" height="255" alt="vmware_KdMEn9lmXz" src="https://github.com/user-attachments/assets/d79c11e3-3dfc-49f8-b46c-c8a2acf5c8bc" />
 
 ![Обновление пакетов системы](1/apt_update.png)
 
