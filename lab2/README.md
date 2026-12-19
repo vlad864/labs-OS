@@ -172,7 +172,8 @@ echo "artem:testers" >> create_users.txt
 cat create_users.txt
 ```
 
-![Содержимое файла create_users.txt](images/screen12.png)
+<img width="799" height="180" alt="image" src="https://github.com/user-attachments/assets/ed3ea3f8-6516-4e2a-9812-b28bfac4c6b0" />
+
 
 ### 5.2. Разработка и запуск сценария
 
@@ -204,7 +205,8 @@ while IFS=: read -r username group; do
 done < "\$file"
 ```
 
-![Исходный код скрипта create_user.sh](images/screen13.png)
+<img width="835" height="455" alt="image" src="https://github.com/user-attachments/assets/02e5c310-d5bb-4c13-8aa0-faacca0a6450" />
+
 
 Скрипту выданы права на выполнение (`chmod +x`), после чего он запущен с привилегиями суперпользователя (`sudo`). При запросе введено имя файла `create_users.txt`:
 
@@ -213,16 +215,17 @@ chmod +x create_user.sh
 sudo ./create_user.sh
 ```
 
-![Запуск скрипта create_user.sh](images/screen14.png)
+<img width="658" height="154" alt="image" src="https://github.com/user-attachments/assets/8f11afbd-9edc-4f99-bdfc-fae805af842c" />
 
-Проверка системных файлов `/etc/passwd` и базы групп подтвердила корректное создание учётных записей `vlad`, `nikita` и `artem` и их распределение по группам `developers` и `testers`:
+
+Проверка системных файлов `/etc/passwd` и базы групп подтвердила создание учётных записей `vlad`, `nikita` и `artem` и их распределение по группам `developers` и `testers`:
 
 ```bash
 tail -n 3 /etc/passwd
 getent group developers testers
 ```
 
-![Проверка созданных пользователей и групп](images/screen15.png)
+<img width="530" height="151" alt="image" src="https://github.com/user-attachments/assets/b25e94f8-ec81-4b45-8791-989b4e7f37b5" />
 
 
 ## Вывод
