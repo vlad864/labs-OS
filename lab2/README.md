@@ -82,16 +82,19 @@ sudo chmod 700 /home/admin/data
 sudo chown admin:developers /home/admin/logs
 sudo chmod 770 /home/admin/logs
 ```
+<img width="602" height="58" alt="image" src="https://github.com/user-attachments/assets/3b2ce33b-1957-4676-9861-7185d0d02a9e" />
 
-![Настройка владельцев и прав доступа](images/screen6.png)
+<img width="666" height="72" alt="image" src="https://github.com/user-attachments/assets/90496acd-f197-4435-bed6-fb775f94062d" />
+
 
 Итоговые атрибуты директорий проверены командой `ls -ld`:
 
 ```bash
-ls -ld /home/admin/data /home/admin/logs
+sudo ls -ld /home/admin/data /home/admin/logs
 ```
 
-![Проверка прав через ls -ld](images/screen7.png)
+<img width="761" height="89" alt="image" src="https://github.com/user-attachments/assets/c7fb9c7e-7b71-452d-b197-902eccc1c0df" />
+
 
 ---
 
