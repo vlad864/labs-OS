@@ -65,7 +65,7 @@ getent group developers testers
 sudo mkdir -p /home/admin/data /home/admin/logs
 ```
 
-<img width="295" height="29" alt="image" src="https://github.com/user-attachments/assets/5e8f179a-51ec-4bc8-bfd3-6d009a36aa8a" />
+<img width="734" height="64" alt="image" src="https://github.com/user-attachments/assets/1d290394-f6a7-4ca0-af03-93b904987c07" />
 
 
 ### 2.2. Назначение владельцев и числовых масок доступа
