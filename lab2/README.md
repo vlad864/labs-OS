@@ -123,7 +123,8 @@ sudo ls -ld /home/admin/data /home/admin/logs
 sudo passwd user1
 ```
 
-![Смена пароля user1](images/screen8.png)
+<img width="449" height="90" alt="image" src="https://github.com/user-attachments/assets/c9980281-0e6a-4f71-8f2b-330862d65baf" />
+
 
 Учётная запись `user2` заблокирована командой `usermod -L`, которая добавляет символ `!` перед хешем пароля и запрещает авторизацию. Попытка переключиться в сессию этого пользователя через `su - user2` завершилась ошибкой аутентификации, что подтверждает корректную работу блокировки:
 
@@ -131,8 +132,9 @@ sudo passwd user1
 sudo usermod -L user2
 su - user2
 ```
+<img width="454" height="85" alt="image" src="https://github.com/user-attachments/assets/a9213f5d-c782-42e4-aa81-a05f3dbd1673" />
 
-![Блокировка user2 и проверка входа](images/screen9.png)
+
 
 ## 4. Аудит и мониторинг активности пользователей
 
