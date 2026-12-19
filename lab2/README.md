@@ -65,7 +65,8 @@ getent group developers testers
 sudo mkdir -p /home/admin/data /home/admin/logs
 ```
 
-![Создание каталогов data и logs](images/screen5.png)
+<img width="295" height="29" alt="image" src="https://github.com/user-attachments/assets/5e8f179a-51ec-4bc8-bfd3-6d009a36aa8a" />
+
 
 ### 2.2. Назначение владельцев и числовых масок доступа
 
