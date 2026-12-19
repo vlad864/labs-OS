@@ -18,7 +18,7 @@ sudo adduser user1
 sudo adduser user2
 ```
 
-![Создание пользователей через adduser](images/screen1.png)
+<img width="464" height="578" alt="image" src="https://github.com/user-attachments/assets/426515a3-3242-4d83-8b9c-53ad95d050e5" />
 
 ### 1.2. Формирование групп и распределение ролей
 
