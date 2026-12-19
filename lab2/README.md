@@ -106,7 +106,7 @@ sudo ls -ld /home/admin/data /home/admin/logs
 
 | Утилита | Назначение в системе | Пример из лабораторной работы |
 | :--- | :--- | :--- |
-| `adduser` | Интерактивное создание пользователя с домашней папкой | `sudo adduser user1` |
+| `useradd` | Интерактивное создание пользователя с домашней папкой | `sudo useradd -m test` |
 | `groupadd` | Регистрация новой пользовательской группы | `sudo groupadd developers` |
 | `usermod` | Изменение параметров учётки, добавление в группы, блокировка | `sudo usermod -aG developers admin` |
 | `gpasswd` | Администрирование состава групп | `sudo gpasswd -a user2 testers` |
