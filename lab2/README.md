@@ -10,7 +10,7 @@
 
 ### 1.1. Регистрация новых пользователей
 
-С помощью интерактивной утилиты `adduser` (автоматически формирует домашний каталог, копирует базовые файлы окружения и запрашивает пароль) в систему добавлены три учётные записи: `admin`, `user1` и `user2`.
+С помощью утилиты `adduser` (автоматически формирует домашний каталог, пароль и т.п.) в систему добавлены три учётные записи: `admin`, `user1` и `user2`.
 
 ```bash
 sudo adduser admin
@@ -20,6 +20,12 @@ sudo adduser user2
 
 <img width="464" height="578" alt="image" src="https://github.com/user-attachments/assets/426515a3-3242-4d83-8b9c-53ad95d050e5" />
 
+```bash
+sudo useradd -m test
+```
+
+<img width="401" height="48" alt="image" src="https://github.com/user-attachments/assets/aa48a8fb-d20c-4b85-8981-53eaa1b10f79" />
+
 ### 1.2. Формирование групп и распределение ролей
 
 С помощью утилиты `groupadd` в систему добавлены две рабочие группы: `developers` и `testers`.
@@ -28,8 +34,8 @@ sudo adduser user2
 sudo groupadd developers
 sudo groupadd testers
 ```
+<img width="524" height="90" alt="image" src="https://github.com/user-attachments/assets/b3955047-ae83-4640-ac6f-6c958406de8a" />
 
-![Создание групп developers и testers](images/screen2.png)
 
 Далее созданные пользователи распределены по группам:
 * учётная запись `admin` включена в группу `developers`;
@@ -43,7 +49,8 @@ sudo usermod -aG testers user1
 sudo gpasswd -a user2 testers
 ```
 
-![Добавление пользователей в группы](images/screen3.png)
+<img width="565" height="103" alt="image" src="https://github.com/user-attachments/assets/7dba8f5a-9e5e-48a6-9c4a-bfaacb36a588" />
+
 
 Проверка корректности привязки выполнена через системную базу данных командой `getent group`:
 
@@ -51,7 +58,8 @@ sudo gpasswd -a user2 testers
 getent group developers testers
 ```
 
-![Проверка состава групп](images/screen4.png)
+<img width="523" height="65" alt="image" src="https://github.com/user-attachments/assets/f92bceda-b3db-4d51-a00f-c51b4ee9647f" />
+
 
 ---
 
