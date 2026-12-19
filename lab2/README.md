@@ -20,7 +20,7 @@ sudo adduser user1
 sudo adduser user2
 ```
 
-![Создание пользователей через adduser](images/screen1.png)
+<img width="464" height="578" alt="vmware_I8ARQL9th7" src="https://github.com/user-attachments/assets/2691993f-2728-48ff-9145-02ce9713df3a" />
 
 ```bash
 sudo useradd -m test
