@@ -148,13 +148,13 @@ who
 w
 ```
 
-![Вывод команд who и w](images/screen10.png)
+<img width="1138" height="155" alt="image" src="https://github.com/user-attachments/assets/d61e4632-a5dd-48d8-9876-e690982a15f5" />
 
 ```bash
 last -n 10
 ```
 
-![История входов last -n 10](images/screen11.png)
+<img width="861" height="272" alt="image" src="https://github.com/user-attachments/assets/24fda3b1-1623-4014-8f6e-e5f2308789db" />
 
 ---
 
