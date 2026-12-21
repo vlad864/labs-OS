@@ -31,7 +31,8 @@ sudo ufw default deny incoming
 sudo ufw default allow outgoing
 ```
 
-![Установка UFW и настройка политик по умолчанию](screenshots/01.png)
+<img width="532" height="112" alt="vmware_lR5Bcn21s0" src="https://github.com/user-attachments/assets/633b25e6-bdfb-4fcd-90e2-fa7862351e1e" />
+
 
 ### 1.2. Разрешение целевых служб и запуск файрвола
 
@@ -44,7 +45,8 @@ sudo ufw allow https
 sudo ufw enable
 ```
 
-![Разрешение SSH, HTTP, HTTPS и запуск UFW](screenshots/02.png)
+<img width="608" height="264" alt="image" src="https://github.com/user-attachments/assets/a5a60647-3546-472a-bc75-af716f7f9641" />
+
 
 ### 1.3. Проверка правил в UFW и iptables
 
@@ -64,7 +66,8 @@ sudo iptables -L -n -v
 
 В цепочке `INPUT` установлена политика `DROP`, а пользовательские правила обрабатываются через вложенные цепочки `ufw-user-input`.
 
-![Вывод ufw status verbose и iptables](screenshots/03.png)
+<img width="1710" height="920" alt="image" src="https://github.com/user-attachments/assets/8489da09-f107-4ba5-9149-69dc02eeafe3" />
+
 
 ---
 
@@ -81,7 +84,10 @@ sudo dpkg-reconfigure -plow unattended-upgrades
 
 В интерактивном окне настройки подтвердил автоматическое скачивание и установку обновлений (**Yes**).
 
-![Установка и настройка unattended-upgrades](screenshots/04.png)
+<img width="1710" height="920" alt="image" src="https://github.com/user-attachments/assets/486adf30-9364-4af1-b63d-d268e85b57ac" />
+
+<img width="1710" height="920" alt="image" src="https://github.com/user-attachments/assets/3ec26c62-4a6c-4835-8a9a-533bf2e3c7ae" />
+
 
 Проверил сгенерированный конфигурационный файл и убедился, что служба активна:
 
@@ -92,7 +98,9 @@ sudo systemctl status unattended-upgrades
 
 Значения `"1"` для параметров `Update-Package-Lists` и `Unattended-Upgrade` подтверждают ежедневную проверку и установку обновлений.
 
-![Проверка 20auto-upgrades и статуса службы](screenshots/05.png)
+
+<img width="1710" height="408" alt="image" src="https://github.com/user-attachments/assets/47b4f22c-5ba8-4fec-b16e-d3c95ad2b240" />
+
 
 ### 2.2. Защита SSH от брутфорс-атак (Fail2ban)
 
@@ -101,6 +109,9 @@ sudo systemctl status unattended-upgrades
 ```bash
 sudo apt install fail2ban python3-systemd -y
 ```
+
+<img width="1710" height="920" alt="image" src="https://github.com/user-attachments/assets/401917e6-fac6-4c85-ba80-0d6e29305f5e" />
+
 
 Чтобы системные обновления не перезаписали настройки в основном файле `jail.conf`, создал отдельный конфигурационный файл `/etc/fail2ban/jail.d/sshd.local`:
 
@@ -122,7 +133,8 @@ bantime = 15m
 
 *При 4 неудачных попытках входа за 10 минут IP-адрес атакующего блокируется на 15 минут.*
 
-![Установка fail2ban и конфигурация sshd.local](screenshots/06.png)
+<img width="1710" height="920" alt="image" src="https://github.com/user-attachments/assets/5c1f53d3-6592-43e2-bae1-7adb2be64a60" />
+
 
 Включил автозапуск службы, перезапустил её и проверил состояние изолятора (jail) для SSH:
 
@@ -132,7 +144,8 @@ sudo systemctl restart fail2ban
 sudo fail2ban-client status sshd
 ```
 
-![Статус fail2ban для sshd](screenshots/07.png)
+<img width="1710" height="343" alt="image" src="https://github.com/user-attachments/assets/5034c032-fcf4-48ba-a85c-430986f7c4f3" />
+
 
 ---
 
@@ -142,7 +155,15 @@ sudo fail2ban-client status sshd
 
 Завершил работу виртуальной машины (`sudo poweroff`). В VMware Workstation открыл настройки машины (**VM → Settings → Hardware → Add → Hard Disk**), выбрал тип контроллера **SCSI** (рекомендуемый), создал новый виртуальный диск размером **3 ГБ** (`zgu_storage.vmdk`) и запустил Debian.
 
-![Добавление нового виртуального диска в VMware](screenshots/08.png)
+<img width="444" height="430" alt="vmware_UxDUOA7F81" src="https://github.com/user-attachments/assets/54de2c11-17f3-4a1b-a806-76db629b4e3e" />
+
+
+<img width="444" height="430" alt="vmware_3BGPTgxQ7m" src="https://github.com/user-attachments/assets/b40e04d7-9f0b-4f94-80f1-9a55efc5178e" />
+
+<img width="442" height="398" alt="vmware_dNapfrVecb" src="https://github.com/user-attachments/assets/95980c25-ac26-4e8f-81f3-4b512432d866" />
+
+<img width="442" height="398" alt="vmware_Vu7ePx4lj5" src="https://github.com/user-attachments/assets/7bc0337f-14eb-48da-b7d4-bcd9bdfd1c8b" />
+
 
 ### 3.2. Разметка диска и создание файловой системы
 
@@ -152,6 +173,9 @@ sudo fail2ban-client status sshd
 lsblk
 ```
 
+<img width="562" height="223" alt="vmware_Y0NBQZXCgY" src="https://github.com/user-attachments/assets/3bf0603f-071e-4d91-bcfc-4001d5e9abea" />
+
+
 Создал таблицу разделов MBR и один основной раздел на всё доступное пространство с помощью утилиты `fdisk`:
 
 ```bash
@@ -160,7 +184,8 @@ sudo fdisk /dev/sdb
 
 *(Последовательность команд в утилите: `n` — новый раздел, `p` — основной, `1` — номер раздела, `Enter` дважды для выбора границ по умолчанию, `w` — запись таблицы разделов на диск).*
 
-![Вывод lsblk и разметка диска в fdisk](screenshots/09.png)
+<img width="1710" height="596" alt="image" src="https://github.com/user-attachments/assets/b7e8636e-8a8d-4f28-a00d-e1b8736199fb" />
+
 
 Отформатировал созданный раздел `/dev/sdb1` в файловую систему `ext4`, создал каталог `/mnt/storage` и выполнил ручное монтирование:
 
@@ -171,7 +196,8 @@ sudo mount /dev/sdb1 /mnt/storage
 df -h /mnt/storage
 ```
 
-![Форматирование в ext4 и проверка через df](screenshots/10.png)
+<img width="1710" height="414" alt="image" src="https://github.com/user-attachments/assets/8ee3517f-0573-4e5e-8013-c37ca7bb9468" />
+
 
 ### 3.3. Настройка автоматического монтирования
 
@@ -194,6 +220,9 @@ sudo nano /etc/fstab
 UUID=вставьте-ваш-UUID-раздела-sdb1  /mnt/storage  ext4  defaults,nofail  0  2
 ```
 
+<img width="1710" height="154" alt="image" src="https://github.com/user-attachments/assets/206d6f94-02a0-4d36-9bf2-5c09e00b8320" />
+
+
 Проверил корректность записи без перезагрузки: отмонтировал раздел, применил конфигурацию `fstab` и проверил таблицу монтирования:
 
 ```bash
@@ -202,7 +231,7 @@ sudo mount -a
 lsblk
 ```
 
-![Получение UUID, редактирование fstab и проверка mount -a](screenshots/11.png)
+<img width="1710" height="321" alt="image" src="https://github.com/user-attachments/assets/e2ebf313-9ea8-47f2-b2bb-e3bb34ff16f1" />
 
 ---
 
@@ -224,7 +253,8 @@ du -sh /var/log
 sudo fdisk -l /dev/sdb
 ```
 
-![Вывод команд lsblk, df, du и fdisk](screenshots/12.png)
+<img width="1710" height="920" alt="image" src="https://github.com/user-attachments/assets/f0d96711-46d3-42c0-99af-1dea58047c2b" />
+
 
 ### 4.2. Автоматическое оповещение при заполнении 80% (скрипт + cron)
 
@@ -265,7 +295,8 @@ sudo /usr/local/bin/disk_monitor.sh
 cat /var/log/disk_alert.log
 ```
 
-![Код скрипта и проверка записи в disk_alert.log](screenshots/13.png)
+<img width="1710" height="793" alt="image" src="https://github.com/user-attachments/assets/62b1f801-0dd3-4c39-a087-15972b0f7ebd" />
+
 
 Настроил регулярный запуск скрипта каждые 15 минут через планировщик задач `cron` от имени суперпользователя:
 
@@ -285,7 +316,8 @@ sudo crontab -e
 sudo crontab -l
 ```
 
-![Проверка задачи в crontab](screenshots/14.png)
+<img width="1710" height="621" alt="image" src="https://github.com/user-attachments/assets/63c104bd-9d7f-4b5c-b3f5-66b2201bd344" />
+
 
 ---
 
