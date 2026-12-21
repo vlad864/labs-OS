@@ -18,7 +18,8 @@
 
 Для ускорения загрузки обновлений и доступа к актуальным веткам ПО конфигурационный файл `/etc/apt/sources.list` был отредактирован в консольном редакторе `nano` (`sudo nano /etc/apt/sources.list`). Помимо стандартных серверов безопасности (`security.debian.org`), в список добавлено российское зеркало **Яндекс** (`mirror.yandex.ru`) для дистрибутива `trixie`.
 
-![Содержимое файла /etc/apt/sources.list с репозиториями Debian и зеркалом Яндекс](3/1_sources_list.png)
+<img width="1710" height="920" alt="vmware_zkpn4XP5Rz" src="https://github.com/user-attachments/assets/162181bf-ada6-4ac6-afbd-768f04c4e29e" />
+
 
 После сохранения конфигурации выполнена синхронизация локального индекса пакетов с серверами репозиториев:
 
@@ -26,7 +27,8 @@
 sudo apt update
 ```
 
-![Обновление списка доступных пакетов командой sudo apt update](3/2_apt_update.png)
+<img width="1710" height="875" alt="vmware_q6NiILazQC" src="https://github.com/user-attachments/assets/93a0db89-3ee4-4f32-947d-b56c69dc7bfd" />
+
 
 ---
 
@@ -38,7 +40,12 @@ sudo apt update
 sudo apt install -y vim curl net-tools apache2
 ```
 
-![Установка пакетов vim, curl, net-tools и apache2 через менеджер APT](3/3_apt_install.png)
+<img width="1710" height="920" alt="vmware_pV6Nw5HIVv" src="https://github.com/user-attachments/assets/480eae48-9bcf-4351-b877-14d392e161df" />
+
+<img width="1710" height="920" alt="vmware_ul1UCNkutJ" src="https://github.com/user-attachments/assets/0d2100b9-4bfe-4775-b0d6-21f1cac99508" />
+
+<img width="1700" height="628" alt="vmware_2kuUe3iMCP" src="https://github.com/user-attachments/assets/53e9a919-4d38-40e3-abb1-f7402a0789d9" />
+
 
 ---
 
