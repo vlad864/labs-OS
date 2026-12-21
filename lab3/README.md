@@ -62,7 +62,8 @@ apt-get install -y vim curl net-tools apache2
 
 Скрипту назначены права на исполнение (`chmod +x`), после чего он был запущен с правами суперпользователя (`sudo ~/scripts/setup_env.sh`).
 
-![Создание, выдача прав на выполнение и запуск скрипта setup_env.sh](3/4_bash_script.png)
+<img width="1710" height="428" alt="vmware_BaY6J7oRme" src="https://github.com/user-attachments/assets/af76450f-a6e4-49c9-8086-97b58f4b417f" />
+
 
 ---
 
@@ -77,7 +78,8 @@ sudo systemctl enable apache2
 sudo systemctl enable ssh
 ```
 
-![Включение автозапуска системных служб apache2 и ssh](3/5_systemctl_enable.png)
+<img width="1710" height="173" alt="vmware_wHwlZvnOXF" src="https://github.com/user-attachments/assets/e21f8b91-41ba-48a5-8226-38a0cda5c2f4" />
+
 
 ---
 
@@ -89,7 +91,8 @@ sudo systemctl enable ssh
 sudo systemctl status apache2
 ```
 
-![Проверка текущего статуса веб-сервера apache2](3/6_apache2_status.png)
+<img width="1710" height="406" alt="vmware_23KuV5GOb5" src="https://github.com/user-attachments/assets/076d0c7e-abb4-4a64-9161-c9237bf91f57" />
+
 
 Далее протестированы остановка, повторный запуск и временное исключение службы из автозагрузки:
 
@@ -98,8 +101,14 @@ sudo systemctl stop apache2
 sudo systemctl start apache2
 sudo systemctl disable apache2
 ```
+<img width="1710" height="425" alt="vmware_OxxjfNJXty" src="https://github.com/user-attachments/assets/4f800807-e382-4e34-b20c-e0453e0a8a8b" />
 
-![Остановка, запуск и отключение автозапуска службы apache2](3/7_apache2_lifecycle.png)
+
+<img width="1710" height="450" alt="vmware_QVzC1aCsWs" src="https://github.com/user-attachments/assets/a53e2f7a-9767-441f-9ccd-8e22fc259ae0" />
+
+
+<img width="1710" height="492" alt="vmware_Dmd0vjoyGy" src="https://github.com/user-attachments/assets/91253fa5-3b44-4c0d-af22-f45a371982b4" />
+
 
 **Анализ изменений в выводе `systemctl status`:**
 
@@ -125,7 +134,8 @@ sudo crontab -e
 15 4 * * * /usr/bin/systemctl restart apache2
 ```
 
-![Добавление задания на перезапуск apache2 в таблицу crontab](3/8_crontab.png)
+<img width="1710" height="920" alt="vmware_bJMEEEu0GY" src="https://github.com/user-attachments/assets/fde59143-1421-41bf-b89b-fdf27c485099" />
+
 
 ---
 
@@ -135,7 +145,8 @@ sudo crontab -e
 
 Перед внесением изменений проанализированы текущие сетевые параметры: интерфейс `ens33` (сетевой адаптер VMware в режиме NAT) получал динамический IP-адрес `192.168.255.129/24` через DHCP, а шлюзом по умолчанию выступал узел `192.168.255.2`.
 
-![Исходные параметры сетевого интерфейса ens33 до настройки](3/9_ip_initial.png)
+<img width="1710" height="425" alt="vmware_zALy2MIeka" src="https://github.com/user-attachments/assets/e759a5db-b26e-472a-9f82-5af98dc07135" />
+
 
 Для закрепления постоянного адреса за сервером отредактирован файл `/etc/network/interfaces` (`sudo nano /etc/network/interfaces`). Интерфейсу `ens33` назначен статический адрес **`192.168.255.150`**:
 
@@ -148,7 +159,8 @@ iface ens33 inet static
     dns-nameservers 8.8.8.8 1.1.1.1
 ```
 
-![Конфигурация статического IP-адреса в файле /etc/network/interfaces](3/10_interfaces_file.png)
+<img width="1710" height="920" alt="vmware_KLd0weSYcX" src="https://github.com/user-attachments/assets/558405e1-4711-465f-b6cf-37d93dcb127e" />
+
 
 **Назначение использованных директив:**
 
@@ -173,10 +185,11 @@ sudo systemctl restart networking
 1. **Проверка параметров интерфейса (`ifconfig`):** подтверждает присвоение адреса `192.168.255.150` и маски `255.255.255.0` адаптеру `ens33`.
 
 ```bash
-ifconfig ens33
+sudo ifconfig ens33
 ```
 
-![Проверка нового статического адреса командой ifconfig ens33](3/11_ifconfig.png)
+<img width="1710" height="241" alt="vmware_jNYu4YzIym" src="https://github.com/user-attachments/assets/d2238207-4e77-4dcc-8303-18f66da3078b" />
+
 
 2. **Проверка таблицы маршрутизации (`ip r`):** подтверждает наличие маршрута по умолчанию (`default via 192.168.255.2`).
 
@@ -184,7 +197,8 @@ ifconfig ens33
 ip r
 ```
 
-![Проверка таблицы маршрутизации командой ip r](3/12_ip_route.png)
+<img width="1710" height="114" alt="vmware_FB2dmO3HvD" src="https://github.com/user-attachments/assets/cd11c756-0e1f-4816-be97-ca9eb3521925" />
+
 
 3. **Проверка внешней связности (`ping`):** отправка 4 контрольных ICMP-пакетов до узла `8.8.8.8` прошла без потерь (`0% packet loss`).
 
@@ -192,7 +206,8 @@ ip r
 ping -c 4 8.8.8.8
 ```
 
-![Проверка доступа в интернет командой ping -c 4 8.8.8.8](3/13_ping.png)
+<img width="1710" height="261" alt="vmware_jJyKGowA9p" src="https://github.com/user-attachments/assets/e0c0ca95-6392-4b86-89ef-38e44c856cda" />
+
 
 ---
 
