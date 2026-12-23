@@ -153,7 +153,7 @@ sudo fail2ban-client status sshd
 
 ### 3.1. Подключение нового виртуального диска в VMware
 
-Завершил работу виртуальной машины `sudo poweroff`. В VMware Workstation открыл настройки машины **VM → Settings → Hardware → Add → Hard Disk**, выбрал тип контроллера **SCSI**, создал новый виртуальный диск размером **3 ГБ** `zgu_storage.vmdk` и запустил Debian.
+Завершил работу виртуальной машины `sudo poweroff`. В VMware Workstation открыл настройки машины **VM → Settings → Hardware → Add → Hard Disk**, выбрал тип контроллера **SCSI**, создал новый виртуальный диск размером **5 ГБ** `zgudisk.vmdk` и запустил Debian.
 
 <img width="444" height="430" alt="vmware_UxDUOA7F81" src="https://github.com/user-attachments/assets/54de2c11-17f3-4a1b-a806-76db629b4e3e" />
 
