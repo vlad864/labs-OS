@@ -16,7 +16,7 @@
 
 ### 1.1. Конфигурация источников пакетов (`/etc/apt/sources.list`)
 
-Для ускорения загрузки обновлений и доступа к актуальным веткам ПО конфигурационный файл `/etc/apt/sources.list` был отредактирован в консольном редакторе `nano` (`sudo nano /etc/apt/sources.list`). Помимо стандартных серверов безопасности (`security.debian.org`), в список добавлено российское зеркало **Яндекс** (`mirror.yandex.ru`) для дистрибутива `trixie`.
+Для ускорения загрузки обновлений и доступа к актуальным веткам ПО конфигурационный файл `/etc/apt/sources.list` был отредактирован в консольном редакторе `nano`:`sudo nano /etc/apt/sources.list`. Помимо стандартных серверов безопасности: `security.debian.org`, в список добавлено зеркало **Яндекс** (`mirror.yandex.ru`.
 
 <img width="1710" height="920" alt="vmware_zkpn4XP5Rz" src="https://github.com/user-attachments/assets/162181bf-ada6-4ac6-afbd-768f04c4e29e" />
 
