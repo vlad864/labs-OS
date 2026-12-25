@@ -307,7 +307,7 @@ sudo crontab -e
 <img width="1718" height="920" alt="image" src="https://github.com/user-attachments/assets/9dd872fb-d80b-486a-b786-d60137b9fb03" />
 
 
-Добавленная строка расписания:
+Добавленная строка расписания сканирование свободного места на диске каждые 15 минут:
 
 ```cron
 */15 * * * * /usr/local/bin/disk_monitor.sh
