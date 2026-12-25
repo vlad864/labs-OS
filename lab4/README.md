@@ -24,7 +24,7 @@ sudo apt update && sudo apt install ufw -y
 <img width="1710" height="920" alt="image" src="https://github.com/user-attachments/assets/2166d34b-36d5-4f34-a743-e89271d33b39" />
 
 
-Задал базовую политику безопасности: весь входящий трафик блокируется, исходящий — разрешается:
+Задал базовую политику безопасности: весь входящий трафик блокируется, исходящий - разрешается:
 
 ```bash
 sudo ufw default deny incoming
@@ -104,7 +104,7 @@ sudo systemctl status unattended-upgrades
 
 ### 2.2. Защита SSH от брутфорс-атак (Fail2ban)
 
-Установил службу `fail2ban` совместно с пакетом `python3-systemd` необходим в Debian 13 для чтения логов напрямую из журнала `systemd`, так как классический файл `/var/log/auth.log` по умолчанию отсутствует:
+Установил службу `fail2ban` совместно с пакетом `python3-systemd` необходим в Debian 13 для чтения логов напрямую из журнала `systemd`, так как файл логов по пути `/var/log/auth.log`  отсутствует:
 
 ```bash
 sudo apt install fail2ban python3-systemd -y
@@ -131,7 +131,7 @@ findtime = 10m
 bantime = 15m
 ```
 
-*При 4 неудачных попытках входа за 10 минут IP-адрес атакующего блокируется на 15 минут.*
+При 4 неудачных попытках входа ближайшие 10 минут, IP-адрес блокируется на 15 минут.
 
 <img width="1710" height="920" alt="image" src="https://github.com/user-attachments/assets/5c1f53d3-6592-43e2-bae1-7adb2be64a60" />
 
