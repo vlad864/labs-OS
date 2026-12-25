@@ -304,6 +304,9 @@ cat /var/log/disk_alert.log
 sudo crontab -e
 ```
 
+<img width="1718" height="920" alt="image" src="https://github.com/user-attachments/assets/9dd872fb-d80b-486a-b786-d60137b9fb03" />
+
+
 Добавленная строка расписания:
 
 ```cron
