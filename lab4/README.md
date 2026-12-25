@@ -102,7 +102,7 @@ sudo systemctl status unattended-upgrades
 <img width="1710" height="408" alt="image" src="https://github.com/user-attachments/assets/47b4f22c-5ba8-4fec-b16e-d3c95ad2b240" />
 
 
-### 2.2. Защита SSH от брутфорс-атак (Fail2ban)
+### 2.2. Защита SSH от брутфорс-атак Fail2ban
 
 Установил службу `fail2ban` совместно с пакетом `python3-systemd` необходим в Debian 13 для чтения логов напрямую из журнала `systemd`, так как файл логов по пути `/var/log/auth.log`  отсутствует:
 
