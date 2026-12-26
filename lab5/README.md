@@ -113,4 +113,68 @@ sudo ufw status verbose
 
 <img width="962" height="693" alt="vmware_XhG5tjUGAD" src="https://github.com/user-attachments/assets/d9f0b320-b6d7-4f70-ad2c-b4d03ebab1a2" />
 
+---
+
+## Задание 2. Настройка веб-сервера и клиента
+
+### 2.1. Установка и запуск Nginx
+На сервере остановлен `apache2` (чтобы освободить порт `80/TCP`), установлен веб-сервер `nginx`, добавлен в автозагрузку и разрешён в файерволе UFW:
+
+```bash
+sudo systemctl disable --now apache2 2>/dev/null || true
+sudo apt update && sudo apt install -y nginx
+sudo systemctl enable --now nginx
+sudo ufw allow 'Nginx Full'
+sudo systemctl status nginx --no-pager
+```
+
+<img width="958" height="970" alt="vmware_XTVXlBbRnD" src="https://github.com/user-attachments/assets/87f48daf-edbd-4d2b-a75c-4bb651117d6c" />
+
+<img width="953" height="992" alt="vmware_XvRo2cQkXn" src="https://github.com/user-attachments/assets/343d1e93-4973-4c39-940d-8b674e598977" />
+
+
+### 2.2. Создание тестовой HTML-страницы
+В корневом каталоге `/var/www/html` создана тестовая страница `index.html`:
+
+```bash
+sudo tee /var/www/html/index.html > /dev/null <<'EOF'
+<html>
+<head><title>Test Page</title></head>
+<body><h1>Hello from Debian!</h1></body>
+</html>
+EOF
+cat /var/www/html/index.html
+```
+
+**Скриншот 9 — Содержимое файла `/var/www/html/index.html`**
+
+![Содержимое index.html](screenshots/09.png)
+
+### 2.3. Проверка доступа по IP-адресу с клиента `pc2`
+На клиентской машине `pc2` установлен `curl` и выполнен запрос к серверу `192.168.255.150`:
+
+```bash
+sudo apt update && sudo apt install -y curl
+curl http://192.168.255.150
+```
+
+В ответ вернулся HTML-код созданной страницы.
+
+**Скриншот 10 — Запрос к веб-серверу по IP-адресу с клиента `pc2`**
+
+![Проверка curl по IP](screenshots/10.png)
+
+### 2.4. Настройка доступа по доменному имени (доп. задание)
+В файл `/etc/hosts` на клиенте `pc2` добавлено соответствие IP-адреса сервера доменному имени `web.lab` и выполнена проверка:
+
+```bash
+echo "192.168.255.150   web.lab" | sudo tee -a /etc/hosts
+curl http://web.lab
+```
+
+**Скриншот 11 — Настройка `/etc/hosts` и запрос по доменному имени `web.lab`**
+
+![Проверка curl по доменному имени](screenshots/11.png)
+
+
 
