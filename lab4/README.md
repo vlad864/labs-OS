@@ -21,8 +21,7 @@
 sudo apt update && sudo apt install ufw -y
 ```
 
-<img width="1710" height="920" alt="image" src="https://github.com/user-attachments/assets/2166d34b-36d5-4f34-a743-e89271d33b39" />
-
+![](01.png)
 
 Задал базовую политику безопасности: весь входящий трафик блокируется, исходящий - разрешается:
 
