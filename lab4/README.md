@@ -231,7 +231,7 @@ sudo mount -a
 lsblk
 ```
 
-<img width="1710" height="321" alt="image" src="https://github.com/user-attachments/assets/e2ebf313-9ea8-47f2-b2bb-e3bb34ff16f1" />
+![](Screenshots/19.png)
 
 ---
 
@@ -253,7 +253,7 @@ du -sh /var/log
 sudo fdisk -l /dev/sdb
 ```
 
-<img width="1710" height="920" alt="image" src="https://github.com/user-attachments/assets/f0d96711-46d3-42c0-99af-1dea58047c2b" />
+![](Screenshots/20.png)
 
 
 ### 4.2. Автоматическое оповещение при заполнении 80% 
@@ -295,7 +295,7 @@ sudo /usr/local/bin/disk_monitor.sh
 cat /var/log/disk_alert.log
 ```
 
-<img width="1710" height="793" alt="image" src="https://github.com/user-attachments/assets/62b1f801-0dd3-4c39-a087-15972b0f7ebd" />
+![](Screenshots/21.png)
 
 
 Настроил регулярный запуск скрипта каждые 15 минут через планировщик задач `cron` от имени суперпользователя:
@@ -304,7 +304,7 @@ cat /var/log/disk_alert.log
 sudo crontab -e
 ```
 
-<img width="1718" height="920" alt="image" src="https://github.com/user-attachments/assets/9dd872fb-d80b-486a-b786-d60137b9fb03" />
+![](Screenshots/22.png)
 
 
 Добавленная строка расписания сканирование свободного места на диске каждые 15 минут:
@@ -319,7 +319,7 @@ sudo crontab -e
 sudo crontab -l
 ```
 
-<img width="1710" height="621" alt="image" src="https://github.com/user-attachments/assets/63c104bd-9d7f-4b5c-b3f5-66b2201bd344" />
+![](Screenshots/23.png)
 
 
 ---
