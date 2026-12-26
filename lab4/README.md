@@ -97,8 +97,7 @@ sudo systemctl status unattended-upgrades
 Значения `"1"` для параметров `Update-Package-Lists` и `Unattended-Upgrade` подтверждают ежедневную проверку и установку обновлений.
 
 
-<img width="1710" height="408" alt="image" src="https://github.com/user-attachments/assets/47b4f22c-5ba8-4fec-b16e-d3c95ad2b240" />
-
+![](Screenshots/07.png)
 
 ### 2.2. Защита SSH от брутфорс-атак Fail2ban
 
@@ -108,7 +107,7 @@ sudo systemctl status unattended-upgrades
 sudo apt install fail2ban python3-systemd -y
 ```
 
-<img width="1710" height="920" alt="image" src="https://github.com/user-attachments/assets/401917e6-fac6-4c85-ba80-0d6e29305f5e" />
+![](Screenshots/08.png)
 
 
 Чтобы системные обновления не перезаписали настройки в основном файле `jail.conf`, создал отдельный конфигурационный файл `/etc/fail2ban/jail.d/sshd.local`:
@@ -131,7 +130,7 @@ bantime = 15m
 
 При 4 неудачных попытках входа ближайшие 10 минут, IP-адрес блокируется на 15 минут.
 
-<img width="1710" height="920" alt="image" src="https://github.com/user-attachments/assets/5c1f53d3-6592-43e2-bae1-7adb2be64a60" />
+![](Screenshots/09.png)
 
 
 Включил автозапуск службы, перезапустил её и проверил состояние изолятора jail для SSH:
@@ -142,7 +141,7 @@ sudo systemctl restart fail2ban
 sudo fail2ban-client status sshd
 ```
 
-<img width="1710" height="343" alt="image" src="https://github.com/user-attachments/assets/5034c032-fcf4-48ba-a85c-430986f7c4f3" />
+![](Screenshots/10.png)
 
 
 ---
@@ -153,14 +152,13 @@ sudo fail2ban-client status sshd
 
 Завершил работу виртуальной машины `sudo poweroff`. В VMware Workstation открыл настройки машины **VM → Settings → Hardware → Add → Hard Disk**, выбрал тип контроллера **SCSI**, создал новый виртуальный диск размером **5 ГБ** `zgudisk.vmdk` и запустил Debian.
 
-<img width="444" height="430" alt="vmware_UxDUOA7F81" src="https://github.com/user-attachments/assets/54de2c11-17f3-4a1b-a806-76db629b4e3e" />
+![](Screenshots/11.png)
 
+![](Screenshots/12.png)
 
-<img width="444" height="430" alt="vmware_3BGPTgxQ7m" src="https://github.com/user-attachments/assets/b40e04d7-9f0b-4f94-80f1-9a55efc5178e" />
+![](Screenshots/13.png)
 
-<img width="442" height="398" alt="vmware_dNapfrVecb" src="https://github.com/user-attachments/assets/95980c25-ac26-4e8f-81f3-4b512432d866" />
-
-<img width="442" height="398" alt="vmware_Vu7ePx4lj5" src="https://github.com/user-attachments/assets/7bc0337f-14eb-48da-b7d4-bcd9bdfd1c8b" />
+![](Screenshots/14.png)
 
 
 ### 3.2. Разметка диска и создание файловой системы
@@ -171,7 +169,7 @@ sudo fail2ban-client status sshd
 lsblk
 ```
 
-<img width="562" height="223" alt="vmware_Y0NBQZXCgY" src="https://github.com/user-attachments/assets/3bf0603f-071e-4d91-bcfc-4001d5e9abea" />
+![](Screenshots/15.png)
 
 
 Создал таблицу разделов MBR и один основной раздел на всё доступное пространство с помощью утилиты `fdisk`:
