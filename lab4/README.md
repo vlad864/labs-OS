@@ -30,7 +30,7 @@ sudo ufw default deny incoming
 sudo ufw default allow outgoing
 ```
 
-<img width="532" height="112" alt="vmware_lR5Bcn21s0" src="https://github.com/user-attachments/assets/633b25e6-bdfb-4fcd-90e2-fa7862351e1e" />
+![](Screenshots/02.png)
 
 
 ### 1.2. Разрешение целевых служб и запуск файрвола
@@ -44,7 +44,7 @@ sudo ufw allow https
 sudo ufw enable
 ```
 
-<img width="608" height="264" alt="image" src="https://github.com/user-attachments/assets/a5a60647-3546-472a-bc75-af716f7f9641" />
+![](Screenshots/03.png)
 
 
 ### 1.3. Проверка правил в UFW и iptables
@@ -65,7 +65,7 @@ sudo iptables -L -n -v
 
 В цепочке `INPUT` установлена политика `DROP`, а пользовательские правила обрабатываются через вложенные цепочки `ufw-user-input`.
 
-<img width="1710" height="920" alt="image" src="https://github.com/user-attachments/assets/8489da09-f107-4ba5-9149-69dc02eeafe3" />
+![](Screenshots/04.png)
 
 
 ---
@@ -83,10 +83,9 @@ sudo dpkg-reconfigure -plow unattended-upgrades
 
 В интерактивном окне настройки подтвердил автоматическое скачивание и установку обновлений (**Yes**).
 
-<img width="1710" height="920" alt="image" src="https://github.com/user-attachments/assets/486adf30-9364-4af1-b63d-d268e85b57ac" />
+![](Screenshots/05.png)
 
-<img width="1710" height="920" alt="image" src="https://github.com/user-attachments/assets/3ec26c62-4a6c-4835-8a9a-533bf2e3c7ae" />
-
+![](Screenshots/06.png)
 
 Проверил сгенерированный конфигурационный файл и убедился, что служба активна:
 
