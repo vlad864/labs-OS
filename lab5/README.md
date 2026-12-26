@@ -82,14 +82,14 @@ ssh zgu1@192.168.255.150
 
 После подтверждения ключа хоста (`yes`) и ввода пароля приглашение командной строки сменилось на `zgu1@pc1:~$`. Для возврата на `pc2` выполнена команда `exit`.
 
-**Скриншот 6 — Подключение с `pc2` на `pc1` по SSH**
 
-![Подключение по SSH](screenshots/06.png)
+<img width="951" height="406" alt="image" src="https://github.com/user-attachments/assets/ca6c0a08-afa9-40bc-8554-21b662a2533f" />
+
 
 ---
 
 ### 1.4. Настройка межсетевого экрана UFW (дополнительное задание)
-Для защиты машин настроен файервол **UFW**: входящий трафик заблокирован по умолчанию (`deny incoming`), исходящий разрешён (`allow outgoing`). До включения экрана открыты порт SSH (`22/TCP`) и доверенная подсеть `192.168.255.0/24`:
+Для защиты машин настроен файервол **UFW**: входящий трафик заблокирован по умолчанию `deny incoming`, исходящий разрешён `allow outgoing`. До включения экрана открыты порт SSH `22/TCP` и доверенная подсеть `192.168.255.0/24`:
 
 ```bash
 sudo apt install -y ufw
@@ -101,8 +101,16 @@ sudo ufw --force enable
 sudo ufw status verbose
 ```
 
-Проверка `ufw status verbose` подтверждает активный статус защиты (`Status: active`) и корректную работу `ping` и `ssh`.
+Проверка `ufw status verbose` подтверждает активный статус защиты (`Status: active`) и корректную работу `ssh`.
 
-**Скриншот 7 — Настройка и статус файервола UFW**
+На госте
 
-![Статус UFW](screenshots/07.png)
+<img width="961" height="996" alt="vmware_8g69otpmwn" src="https://github.com/user-attachments/assets/831053a6-3ff1-4955-a7ba-8614d5c0b6d0" />
+
+<img width="966" height="162" alt="vmware_Azn2YbZKm2" src="https://github.com/user-attachments/assets/a78e4b64-9c79-43f9-ae3b-1f516afa19b6" />
+
+На сервере
+
+<img width="962" height="693" alt="vmware_XhG5tjUGAD" src="https://github.com/user-attachments/assets/d9f0b320-b6d7-4f70-ad2c-b4d03ebab1a2" />
+
+
