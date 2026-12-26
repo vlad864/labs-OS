@@ -154,9 +154,14 @@ sudo fail2ban-client status sshd
 
 ![](Screenshots/11.png)
 
+
 ![](Screenshots/12.png)
 
+
+
 ![](Screenshots/13.png)
+
+
 
 ![](Screenshots/14.png)
 
