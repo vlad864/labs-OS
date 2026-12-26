@@ -185,8 +185,7 @@ sudo fdisk /dev/sdb
 
 *Последовательность команд в утилите: `n` - новый раздел, `p` - основной, `1` - номер раздела, `Enter` дважды для выбора границ по умолчанию, `w` - запись таблицы разделов на диск.*
 
-<img width="1710" height="596" alt="image" src="https://github.com/user-attachments/assets/b7e8636e-8a8d-4f28-a00d-e1b8736199fb" />
-
+![](Screenshots/16.png)
 
 Отформатировал созданный раздел `/dev/sdb1` в файловую систему `ext4`, создал каталог `/mnt/storage` и выполнил ручное монтирование:
 
@@ -197,7 +196,7 @@ sudo mount /dev/sdb1 /mnt/storage
 df -h /mnt/storage
 ```
 
-<img width="1710" height="414" alt="image" src="https://github.com/user-attachments/assets/8ee3517f-0573-4e5e-8013-c37ca7bb9468" />
+![](Screenshots/17.png)
 
 
 ### 3.3. Настройка автоматического монтирования
@@ -221,7 +220,7 @@ sudo nano /etc/fstab
 UUID=вставьте-ваш-UUID-раздела-sdb1  /mnt/storage  ext4  defaults,nofail  0  2
 ```
 
-<img width="1710" height="154" alt="image" src="https://github.com/user-attachments/assets/206d6f94-02a0-4d36-9bf2-5c09e00b8320" />
+![](Screenshots/18.png)
 
 
 Проверил корректность записи без перезагрузки: отмонтировал раздел, применил конфигурацию `fstab` и проверил таблицу монтирования:
